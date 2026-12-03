@@ -31,7 +31,7 @@
 
 |               🧠 Total Solved               |                  🟢 Easy                  |                   🟡 Medium                   |                  🔴 Hard                  |
 | :-----------------------------------------: | :---------------------------------------: | :-------------------------------------------: | :---------------------------------------: |
-| **<!-- TOTAL_START -->171<!-- TOTAL_END -->** | **<!-- EASY_START -->70<!-- EASY_END -->** | **<!-- MEDIUM_START -->79<!-- MEDIUM_END -->** | **<!-- HARD_START -->11<!-- HARD_END -->** |
+| **<!-- TOTAL_START -->208<!-- TOTAL_END -->** | **<!-- EASY_START -->85<!-- EASY_END -->** | **<!-- MEDIUM_START -->91<!-- MEDIUM_END -->** | **<!-- HARD_START -->15<!-- HARD_END -->** |
 
 </p>
 
@@ -49,11 +49,11 @@
 
 </p>
 
-🟢 **Easy:** <!-- EASY_PROGRESS_START -->70<!-- EASY_PROGRESS_END -->
+🟢 **Easy:** <!-- EASY_PROGRESS_START -->85<!-- EASY_PROGRESS_END -->
 
-🟡 **Medium:** <!-- MEDIUM_PROGRESS_START -->79<!-- MEDIUM_PROGRESS_END -->
+🟡 **Medium:** <!-- MEDIUM_PROGRESS_START -->91<!-- MEDIUM_PROGRESS_END -->
 
-🔴 **Hard:** <!-- HARD_PROGRESS_START -->11<!-- HARD_PROGRESS_END -->
+🔴 **Hard:** <!-- HARD_PROGRESS_START -->15<!-- HARD_PROGRESS_END -->
 
 > The numbers above are generated automatically from the solution files in this repository.
 
